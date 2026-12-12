@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 79453,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e6d3fbdacee6c7aaa849567718fd3d0c4ff3bd2cf0ee75d2888f9a863f606a98",
+      "sha256": "e6d3fbdacee6c7aaa849567718fd3d0c4ff3bd2cf0ee75d2888f9a863f606a98"
+    },
+    "source": {
+      "bytes": 8418,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "d5848e35c400d044bf7bc264e2af3e58940f898307d9d736d12202a7380233d5",
+      "sha256": "d5848e35c400d044bf7bc264e2af3e58940f898307d9d736d12202a7380233d5"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We give a generating-function proof of the conjecture in the Formula section of OEIS A252505 (Antti Karttunen, 14 May 2025, revision 47): A252505(n) = sum_{d|n} A018892(d) A378214(n/d) for every positive integer n. This decomposition also gives proofs of both convolution conjectures in A369255 and an analogue for divisors free of mth powers for every m >= 2.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "5f96fce7d1fb35e25954e40160c2be097126744c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/Arith/Divisors/OeisA252505FourthPowerFreeConvolution.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 79453,
+      "sha256": "e6d3fbdacee6c7aaa849567718fd3d0c4ff3bd2cf0ee75d2888f9a863f606a98",
+      "url": "/api/v1/collected-papers/oeis-a252505-fourth-power-free-convolution/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-12T04:24:42.811190846Z",
+    "record": "oeis-a252505-fourth-power-free-convolution",
+    "repository_name": "10.5281-zenodo.24877886-karttunen-s-convolution-conjecture-for-fourth-power-free-divisors",
+    "source": {
+      "bytes": 8418,
+      "sha256": "d5848e35c400d044bf7bc264e2af3e58940f898307d9d736d12202a7380233d5",
+      "url": "/api/v1/collected-papers/oeis-a252505-fourth-power-free-convolution/files/source?version=2"
+    },
+    "title": "Karttunen's convolution conjecture for fourth-power-free divisors",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-12T04:24:42.811190846Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "oeis-a252505-fourth-power-free-convolution"
+  }
+}

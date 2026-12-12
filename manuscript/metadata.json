@@ -1,0 +1,15 @@
+{
+  "id": "oeis-a252505-fourth-power-free-convolution",
+  "revision": 2,
+  "problem_ids": ["oeis-a252505-fourth-power-free-convolution", "a369255-dirichlet"],
+  "topic": "The conjectured Dirichlet convolution for the number of fourth-power-free divisors",
+  "title": "Karttunen's convolution conjecture for fourth-power-free divisors",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We give a generating-function proof of the conjecture in the Formula section of OEIS A252505 (Antti Karttunen, 14 May 2025, revision 47): A252505(n) = sum_{d|n} A018892(d) A378214(n/d) for every positive integer n. This decomposition also gives proofs of both convolution conjectures in A369255 and an analogue for divisors free of mth powers for every m >= 2.",
+  "summary": "The pinned Lean declarations prove the A252505 convolution and unit-fraction counts and both A369255 convolutions. The prime-power series arguments and the general exponent extension are written proofs. Integer checks cover 1 through 4096, including the extension for exponents 2 through 8.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/Arith/Divisors/OeisA252505FourthPowerFreeConvolution.lean"
+}
