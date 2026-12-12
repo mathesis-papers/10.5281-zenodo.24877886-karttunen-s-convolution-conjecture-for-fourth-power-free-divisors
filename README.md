@@ -5,13 +5,15 @@
 We give a generating-function proof of the conjecture in the Formula section of OEIS A252505 (Antti Karttunen, 14 May 2025, revision 47): A252505(n) = sum_{d|n} A018892(d) A378214(n/d) for every positive integer n. This decomposition also gives proofs of both convolution conjectures in A369255 and an analogue for divisors free of mth powers for every m >= 2.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24877887](https://doi.org/10.5281/zenodo.24877887)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24877886](https://doi.org/10.5281/zenodo.24877886)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [oeis-a252505-fourth-power-free-convolution](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a252505-fourth-power-free-convolution?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Karttunen's convolution conjecture for fourth-power-free divisors. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a252505-fourth-power-free-convolution?version=2
+Haobo Ma, Wenlin Zhang (2026). Karttunen's convolution conjecture for fourth-power-free divisors. Mathesis, version 2. https://doi.org/10.5281/zenodo.24877887
 
 ## Statement progress
 
